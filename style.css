@@ -1,0 +1,30 @@
+body {
+    background-color: white;
+    font-family: Arial;
+}
+
+#cookieBox {
+    background: #333333;
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    display: none; 
+}
+
+#cookieBox p {
+    float: left;
+    margin-left: 20px;
+    color: white;
+}
+
+#btn {
+    float: right;
+    margin-right: 40px;
+    margin-top: 15px;
+    background-color: green;
+    color: white;
+    border: 0px;
+    padding: 10px;
+}
